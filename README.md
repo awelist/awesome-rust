@@ -50,6 +50,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Serde](https://serde.rs/): A powerful serialization and deserialization library for Rust.
 - [Diesel](http://diesel.rs/): A safe, extensible ORM and query builder for Rust.
 - [Actix](https://actix.rs/): A fast, actor-based web framework for building highly scalable and concurrent applications.
+- [Rust Search](https://github.com/ParthJadhav/Rust_Search) — Search directory trees by filename, path and metadata, with optional parallel traversal.
 
 ## Tools
 
