@@ -57,6 +57,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [rustfmt](https://github.com/rust-lang/rustfmt): A tool for formatting Rust code according to style guidelines.
 - [Clippy](https://github.com/rust-lang/rust-clippy): A collection of lints to catch common mistakes and improve your Rust code.
 - [Rust Analyzer](https://rust-analyzer.github.io/): A fast and feature-rich IDE extension for Rust.
+- [Beacon Firewall](https://beaconfirewall.com): Offline prompt-injection firewall for AI agents, shipped as a single Rust binary for Windows and Linux.
 
 ## Blogs and Newsletters
 
