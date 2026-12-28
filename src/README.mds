@@ -1,41 +1,70 @@
-doc "Awesome Name" {
+doc "Awesome Rust" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
+  | [![DOI](https://zenodo.org/badge/655450977.svg)](https://doi.org/10.5281/zenodo.19681827) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+  |
   | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | > A curated list of awesome resources and tips for Rust programming language enthusiasts.
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Official Resources" {
+    | - [The Rust Programming Language Book](https://doc.rust-lang.org/book/): The official book for learning Rust.
+    | - [Rust by Example](https://doc.rust-lang.org/rust-by-example/): A collection of Rust code examples covering various topics.
+    | - [Rust Standard Library Documentation](https://doc.rust-lang.org/std/): Detailed documentation for the Rust standard library.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Community" {
+    | - [Rust Programming Language Forum](https://users.rust-lang.org/): An active community forum for discussing Rust-related topics and getting help.
+    | - [Rust Reddit](https://www.reddit.com/r/rust/): The Rust subreddit with news, discussions, and project showcases.
+    | - [Rust Discord](https://discord.gg/rust-lang): Join the official Rust Discord server to chat with fellow Rustaceans.
   }
 
-  section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+  section "Learning" {
+    | - [Rustlings](https://github.com/rust-lang/rustlings): Small exercises to get you started with Rust.
+    | - [Rust Cookbook](https://rust-lang.github.io/rust-cookbook/): A collection of Rust recipes and idiomatic solutions to common problems.
+    | - [The Rustonomicon](https://doc.rust-lang.org/nomicon/): The unofficial guide to all the dark corners of the Rust programming language.
+    | - [Rust Design Patterns](https://rust-unofficial.github.io/patterns/): Common design patterns implemented in Rust.
+  }
+
+  section "Libraries" {
+    | - [Tokio](https://tokio.rs/): An asynchronous runtime for Rust that enables writing asynchronous programs.
+    | - [Rocket](https://rocket.rs/): A web framework for Rust that makes building web applications simple and intuitive.
+    | - [Serde](https://serde.rs/): A powerful serialization and deserialization library for Rust.
+    | - [Diesel](http://diesel.rs/): A safe, extensible ORM and query builder for Rust.
+    | - [Actix](https://actix.rs/): A fast, actor-based web framework for building highly scalable and concurrent applications.
+  }
+
+  section "Tools" {
+    | - [Cargo](https://doc.rust-lang.org/cargo/): The package manager and build system for Rust.
+    | - [rustfmt](https://github.com/rust-lang/rustfmt): A tool for formatting Rust code according to style guidelines.
+    | - [Clippy](https://github.com/rust-lang/rust-clippy): A collection of lints to catch common mistakes and improve your Rust code.
+    | - [Rust Analyzer](https://rust-analyzer.github.io/): A fast and feature-rich IDE extension for Rust.
+  }
+
+  section "Blogs and Newsletters" {
+    | - [Rust Blog](https://blog.rust-lang.org/): Official blog for the Rust programming language.
+    | - [This Week in Rust](https://this-week-in-rust.org/): A weekly newsletter highlighting interesting Rust projects, tools, and articles.
+    | - [Are We Web Yet?](https://www.arewewebyet.org/): A blog focused on Rust's web development ecosystem.
+    | - [The Rusty Spike](https://rusty-spike.blubrry.net/): A podcast discussing various topics related to Rust.
+  }
+
+  section "Miscellaneous" {
+    | - [Rustlings](https://github.com/rust-lang/rustlings): Small exercises to get you started with Rust.
+    | - [Rust Cookbook](https://rust-lang.github.io/rust-cookbook/): A collection of Rust recipes and idiomatic solutions to common problems.
+    | - [The Rustonomicon](https://doc.rust-lang.org/nomicon/): The unofficial guide to all the dark corners of the Rust programming language.
+    | - [Rust Design Patterns](https://rust-unofficial.github.io/patterns/): Common design patterns implemented in Rust.
   }
 
   section "Contribute" {
@@ -45,17 +74,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
