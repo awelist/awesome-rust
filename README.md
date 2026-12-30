@@ -2,13 +2,13 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/655450977.svg)](https://doi.org/10.5281/zenodo.19681827)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/655450977.svg)](https://doi.org/10.5281/zenodo.19681827)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
 > A curated list of awesome resources and tips for Rust programming language enthusiasts.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -32,12 +32,11 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Rust Programming Language Forum](https://users.rust-lang.org/): An active community forum for discussing Rust-related topics and getting help.
 - [Rust Reddit](https://www.reddit.com/r/rust/): The Rust subreddit with news, discussions, and project showcases.
-- [Rust Discord](https://discord.gg/rust-lang): Join the official Rust Discord server to chat with fellow Rustaceans.
+- [Rust Discord](https://discord.com/invite/rust-lang): Join the official Rust Discord server to chat with fellow Rustaceans.
 
 ## Learning
 
 - [Rustlings](https://github.com/rust-lang/rustlings): Small exercises to get you started with Rust.
-- [Rust Cookbook](https://rust-lang.github.io/rust-cookbook/): A collection of Rust recipes and idiomatic solutions to common problems.
 - [The Rustonomicon](https://doc.rust-lang.org/nomicon/): The unofficial guide to all the dark corners of the Rust programming language.
 - [Rust Design Patterns](https://rust-unofficial.github.io/patterns/): Common design patterns implemented in Rust.
 
@@ -48,7 +47,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Serde](https://serde.rs/): A powerful serialization and deserialization library for Rust.
 - [Diesel](http://diesel.rs/): A safe, extensible ORM and query builder for Rust.
 - [Actix](https://actix.rs/): A fast, actor-based web framework for building highly scalable and concurrent applications.
-- [Rust Search](https://github.com/ParthJadhav/Rust_Search) - Rust library for searching directory trees by filename, path, glob, regex, and filesystem metadata, with lazy and parallel traversal, filtering, and optional fuzzy-search snapshots.
+- [Rust Search](https://github.com/ParthJadhav/Rust_Search) — Rust library for searching directory trees by filename, path, glob, regex, and filesystem metadata, with lazy and parallel traversal, filtering, and optional fuzzy-search snapshots.
 
 ## Tools
 
@@ -62,12 +61,10 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Rust Blog](https://blog.rust-lang.org/): Official blog for the Rust programming language.
 - [This Week in Rust](https://this-week-in-rust.org/): A weekly newsletter highlighting interesting Rust projects, tools, and articles.
 - [Are We Web Yet?](https://www.arewewebyet.org/): A blog focused on Rust's web development ecosystem.
-- [The Rusty Spike](https://rusty-spike.blubrry.net/): A podcast discussing various topics related to Rust.
 
 ## Miscellaneous
 
 - [Rustlings](https://github.com/rust-lang/rustlings): Small exercises to get you started with Rust.
-- [Rust Cookbook](https://rust-lang.github.io/rust-cookbook/): A collection of Rust recipes and idiomatic solutions to common problems.
 - [The Rustonomicon](https://doc.rust-lang.org/nomicon/): The unofficial guide to all the dark corners of the Rust programming language.
 - [Rust Design Patterns](https://rust-unofficial.github.io/patterns/): Common design patterns implemented in Rust.
 
